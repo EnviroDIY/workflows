@@ -104,7 +104,7 @@ jobs:
 
       - name: Install or Restore basic apt-get packages
         id: install_apt_get_deps
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: >
             dia curl wget mscgen python3-tk ghostscript dvisvgm
@@ -123,7 +123,7 @@ jobs:
         #     ) || (steps.install_graphviz_deb.outcome != 'success' &&
         #             steps.install_graphviz_deb.outcome != 'skipped')
         #   }}
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: >
             libtool libltdl-dev automake autoconf pkg-config
@@ -224,7 +224,7 @@ jobs:
             ) || (steps.install_doxygen_tar.outcome != 'success' &&
                     steps.install_doxygen_tar.outcome != 'skipped')
           }}
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: >
             build-essential flex bison
